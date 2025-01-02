@@ -9,3 +9,4 @@ If you feel prepared, do start exploring structures from all over for diamonds a
 
 Diamond ore in caves do not drop diamonds and can only be processed via late game machines. In this stage the most important ores are iron, tin, and copper. Iron allows you to make the Forge from Modern Industrialization, while tin and copper in their dust form can be turned into bronze which is the basis for the many machines of this modpack!
 ![](https://raw.githubusercontent.com/seymourimadeit/once-upon-a-time-modpack/refs/heads/main/config/fancymenu/slideshows/bruh/images/2024-11-27_23.28.32.png)
+After bronze comes steel, which you'll need lots of coal and iron for. Once you get a good steel production process going (see, MI guidebook) you can make iron smithing templates which allow you to finally make iron armor! You can now go on more dangerous quests like fighting off an ominous trial chamber or sneaking through an ancient city. (they both will give you an eye)
